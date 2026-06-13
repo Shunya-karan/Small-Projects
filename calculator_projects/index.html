@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Calculator</title>
+    <link rel="stylesheet" href="calculator.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+</head>
+
+
+<body>
+            <h1>CALCULATOR</h1>
+            <br><br>
+<div class="container">
+
+         <input type="text" readonly id="display" placeholder="0" >
+   
+    <div class="keys">       
+        <input type="button" value="AC" class="operator" onclick="clearDisplay()">
+        <input type="button" value="Del" class="operator" onclick="delt()">
+        <input type="button" value="%" class="operator" onclick="appenToDisplay('%')">
+        <input type="button" class="operator" value="X" onclick="appenToDisplay('*')">
+       
+        <input type="button" value="7" onclick="appenToDisplay('7')">
+        <input type="button" value="8" onclick="appenToDisplay('8')">
+        <input type="button" value="9" onclick="appenToDisplay('9')">
+        <input type="button" class="operator" value="/" onclick="appenToDisplay('/')">
+         
+        <input type="button" value="4" onclick="appenToDisplay('4')">
+        <input type="button" value="5" onclick="appenToDisplay('5')">
+        <input type="button" value="6" onclick="appenToDisplay('6')">
+        <input type="button" class="operator" value="-" onclick="appenToDisplay('-')">
+       
+        <input type="button" value="1" onclick="appenToDisplay('1')">
+        <input type="button" value="2" onclick="appenToDisplay('2')">
+        <input type="button" value="3" onclick="appenToDisplay('3')">
+        <input type="button" class="operator" value="+" onclick="appenToDisplay('+')">
+    
+        <input type="button"  value="00" onclick="appenToDisplay('00')">
+        <input type="button" value="0" onclick="appenToDisplay('0')">
+        <input type="button"  value="." onclick="appenToDisplay('.')">
+        <input type="button" class="operator-eq" value="=" onclick="calculate()">
+    </div>
+</div>
+   
+    <script src="calculator.js"></script>
+</body>
+</html>

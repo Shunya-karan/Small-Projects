@@ -1,0 +1,679 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+     margin: 0; 
+     padding: 0;
+      box-sizing: border-box; 
+      background-color: #f0f0f0
+}
+header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background-color: hsl(0, 0%, 20%);
+    color: white;
+    padding: 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    z-index: 1000;
+    gap: 5px;
+}
+
+#logo-container {
+    display: flex;
+    align-items: center;
+}
+
+#logo-container h3 {
+    cursor: pointer;
+}
+
+#logo {
+    height: 50px;
+    margin-right: 10px;
+    cursor: pointer;
+}
+
+#search-bar {
+    display: flex;
+    align-items: center; /* Align items in the center vertically */
+    justify-content: center;
+    padding: 10px;
+    background-color: hsl(0, 0%, 20%);
+    border-bottom: 1px solid hsl(0, 0%, 20%);
+    flex-grow: 1; /* Allow the search bar to grow and take available space */
+    max-width: 600px; /* Optional: Set a max width for the search bar */
+    margin: 0 20px; /* Add some margin to center it better */
+}
+
+#search-bar input[type="text"] {
+    padding: 10px;
+    margin: 10px;
+    width: 300px;
+    border: 1px solid hsl(0, 0%, 0%);
+    border-radius: 15px;
+}
+
+#search-bar button {
+    padding: 0; /* Remove padding to make the button circular */
+    font-size: 1rem;
+    color: hsl(0, 0%, 100%);
+    background-color: hsl(211, 100%, 50%);
+    border: none;
+    height: 40px; /* Adjust height to align with input field */
+    width: 40px; /* Adjust width to make it circular */
+    border-radius: 50%; /* Make the button circular */
+    cursor: pointer;
+    transition: background-color 0.3s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#search-bar button:hover {
+    background-color: hsl(211, 86%, 64%);
+}
+
+.Navbar {
+    background-color: hsl(0, 0%, 20%);
+}
+
+#navigation {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    padding: 0;
+    margin-right: 20px;
+}
+
+#navigation li {
+    margin: 0 10px;
+}
+
+#navigation a {
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    padding: 5px 10px;
+    transition: color 0.3s ease, border 0.3s ease;
+}
+
+#navigations:hover {
+    color: rgb(255, 255, 255);
+    border: 1px solid hsla(240, 100%, 50%, 0.507);
+    padding: 2px 8px;
+    border-radius: 10px;
+    background-color: hsla(211, 100%, 50%, 0.349);
+    transition: color 0.3s ease, border 0.3s ease;
+}
+
+.active {
+    
+    color: rgb(255, 255, 255);
+    border: 1px solid blue;
+    padding: 2px 10px;
+    border-radius: 10px;
+    background-color: hsl(211, 100%, 50%);
+    text-decoration: underline;
+}
+
+#login a {
+    color: hsl(168, 76%, 42%);
+}
+
+#login a:hover {
+    color: hsl(162, 73%, 56%);
+    text-decoration: underline;
+}
+
+main {
+    margin-top: 100px; /* Ensure content doesn't overlap with header */
+}
+
+#hero-banner {
+    width: 100%;
+    position: relative;
+    text-align: center;
+    overflow: hidden;
+}
+
+#hero-video {
+    width: 100%;
+    height: auto;
+    object-fit: cover; /* Ensures the video covers the entire section without distortion */
+}
+
+#hero-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+#hero-banner h2 {
+    font-size: 2.5rem;
+    margin: 20px 0;
+
+}
+
+
+#hero-banner p {
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+    
+}
+
+#hero-banner button {
+    padding: 10px 20px;
+    font-size: 1rem;
+    color: hsl(0, 0%, 100%);
+    background-color: hsl(211, 100%, 50%);
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+#hero-banner button:hover {
+    background-color: hsl(211, 100%, 35%);
+}
+
+
+.featured-products {
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    flex-wrap: wrap;
+    column-gap: 2em;
+    row-gap: 2em;
+    background-color: white;
+    /* margin: 20px 0; */
+    /* border: solid; */
+    /* box-shadow: 0 4px 8px hsl(0, 100%, 0%); */
+    border-radius: 10px;
+    overflow-clip-margin: 32px;
+    
+   
+}
+
+.featured-products h2 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+    background: linear-gradient(to right, #007bff, #ff6347);  
+    -webkit-background-clip: text;
+    color: transparent;
+    font-weight: bold;
+}
+
+#featured-product-listing {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr); /* Four products per row */
+    gap: 2%; /* Adjust gap to control spacing */
+
+}
+
+#feturedproduct {
+    background: #f9f9f9;
+    padding: 1rem;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+}
+
+#feturedproduct:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgb(23, 82, 190);
+}
+
+#feturedproduct img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+#feturedproduct h3 {
+    margin: 1rem 0;
+    font-size: 1.2rem;
+}
+/* 
+.featured-products p, .featured-products button {
+    display: inline-block; /* Ensure price and button are inline */
+    /* vertical-align: middle; /* Align to middle */
+/* } */ 
+
+#price {
+    color: #007bff;
+    font-size: 1.1rem;
+    margin: 1rem 0;
+}
+
+#feturedproduct button i {
+    font-size: 1.2rem;
+}
+
+.featured-products button {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 10px;
+    margin-bottom: 0;
+    font-size: 1rem;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.featured-products button:hover {
+    background-color: #0056b3;
+}
+
+
+.testimonials {
+    padding: 2rem;
+    width: 100%;
+    /* max-width: 1200px; */
+    background-color: #f9f9f9;
+    margin: 20px 0;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+    text-align: center;
+}
+
+.testimonials h2 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+    background: linear-gradient(to right, hsl(106, 75%, 46%), #c91a11);  
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+#testimonial {
+    margin: 1rem 0;
+    padding: 1rem;
+    background-color: white;
+    border-radius: 5px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    display: flex;
+    flex-wrap: nowrap;
+    align-items: center;
+    text-align: right;
+    border-radius: 10px; 
+}
+
+.testimonial-img {
+    width: 100px;
+    height: 100px;
+    border-radius: 100%; /* Adjust for more rectangular shape */
+    margin-right: 20px;
+}
+
+.testimonial-content {
+    text-align: left;
+    flex-grow: 1;
+}
+
+.testimonial-content h3 {
+    margin: 0;
+    font-size: 1.2rem;
+    color: #333;
+}
+
+.testimonial-content .designation {
+    font-size: 0.9rem;
+    color: #777;
+}
+
+.testimonial-content p {
+    font-size: 1.1rem;
+    color: #333;
+    font-style: italic;
+    margin-top: 5px;
+}
+
+
+
+.product-categories {
+    padding: 2rem;
+    width: 100%;
+    background-color: white;
+    margin: 20px 0;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+    text-align: center;
+}
+
+.product-categories h2 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+    background: linear-gradient(to right, hsl(294, 75%, 46%), #0ad8d8);  
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+.category-container {
+    display: flex; /* Use flexbox layout */
+    flex-wrap: nowrap; /* Prevent wrapping */
+    justify-content: space-around; /* Space between items */
+    overflow-x: auto; /* Enable horizontal scrolling if needed */
+}
+
+.category {
+    flex: 0 0 auto; /* Prevent shrinking or growing */
+    width: 200px; /* Set a fixed width */
+    margin: 0 1rem; /* Add some space between categories */
+    background-color: #f9f9f9;
+    border-radius: 10px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    text-align: center;
+    cursor: pointer;
+}
+
+.category img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-bottom: 1px solid #ddd;
+}
+.category:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgb(23, 82, 190);
+
+}
+
+.category h3 {
+    font-size: 1.2rem;
+    margin: 0.5rem 0;
+    color: #333;
+}
+.category h3:hover {
+    font-size: 1.1rem;
+    margin: 0.5rem 0;
+    color: #646161;
+}
+
+
+
+
+#promotions {
+    padding: 2rem;
+    background-color: white;
+    margin: 20px 0;
+    box-shadow: 0 4px 8px rgba(5, 23, 193, 0.1);
+    border-radius: 10px;
+    text-align: center;
+}
+
+#promotions h2 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+    background: linear-gradient(to right, hsl(253, 92%, 19%), #d80a0a);  
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+.promotion-banner {
+    background-color: #f0f0f0;
+    padding: 1rem;
+    border-radius: 10px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.promotion-banner video {
+    width: 60%;
+    height: auto;
+    border-radius: 10px;
+    margin-bottom: 1rem;
+}
+
+.promotion-banner p {
+    font-size: 1.1rem;
+    color: #333;
+}
+
+
+#newsletter-signup {
+    padding: 2rem;
+    width: 100%;
+}
+
+.newsletter-card {
+    background-color: rgba(0, 0, 0, 0.7);
+    padding: 2rem;
+    border-radius: 10px;
+    max-width: 600px;
+    margin: 0 auto;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+#newsletter-signup h2 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+    color: #ffdd57; /* Adjust color as needed */
+}
+
+#newsletter-signup p {
+    font-size: 1.1rem;
+    margin-bottom: 1rem;
+    color: #ccc;
+}
+
+#newsletter-signup form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#newsletter-signup input[type="email"] {
+    padding: 10px;
+    margin: 10px 0;
+    border: none;
+    border-radius: 5px;
+    width: 100%;
+    max-width: 400px;
+    font-size: 1rem;
+}
+
+#newsletter-signup button {
+    padding: 10px 20px;
+    color: white;
+    background-color: hsl(48, 100%, 50%);
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    font-size: 1rem;
+}
+
+#newsletter-signup button:hover {
+    background-color: hsl(48, 88%, 68%);
+}
+
+
+
+footer {
+    background-color: hsl(0, 0%, 20%);
+    color: hsl(0, 0%, 100%);
+    padding: 1rem 0; /* Reduce padding to make the footer height smaller */
+    text-align: center;
+}
+
+.footer-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    margin: 0 auto;
+}
+
+.footer-section {
+    flex: 1 1 30%;
+    margin: 0.5rem; /* Reduce margin to save space */
+}
+
+.footer-section h3 {
+    font-size: 1.2rem; /* Reduce font size */
+    margin-bottom: 0.5rem; /* Reduce margin */
+}
+
+.footer-section p,
+.footer-section ul,
+.footer-section a {
+    color: hsl(0, 0%, 80%);
+    font-size: 0.9rem; /* Reduce font size */
+    text-decoration: none;
+}
+
+.footer-section ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-section ul li {
+    margin: 0.25rem 0; /* Reduce margin */
+}
+
+.footer-section ul li a:hover {
+    color: hsl(0, 0%, 100%);
+    text-decoration: underline;
+}
+
+.icon {
+    display: flex;
+    justify-content: center;
+    gap: 0.5rem; 
+    padding: 0.5rem 0; 
+}
+
+.icon a {
+    color: hsl(0, 0%, 100%);
+    text-decoration: none;
+    transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.icon i {
+    font-size: 1.2rem; 
+}
+
+.footer-bottom {
+    margin-top: 1rem; 
+    margin-bottom: 0;
+    font-size: 0.8rem; /* Reduce font size */
+    color: hsl(0, 26%, 89%);
+}
+
+
+.fa-brands.fa-youtube.fa-5x{
+    color:  rgb(255, 0, 0);
+}
+.fa-brands.fa-youtube.fa-5x:hover{
+    color:  rgb(235, 11, 11);
+    transform: scale(1.1);
+}
+
+.fa-brands.fa-x-twitter{
+    color:  rgb(133, 135, 136);
+}
+.fa-brands.fa-x-twitter:hover{
+    color:  rgb(102, 102, 102);
+    transform: scale(1.1);
+}
+
+.fa-brands.fa-linkedin.fa-5x{
+    color:  rgb(0, 195, 255);
+}
+.fa-brands.fa-linkedin.fa-5x:hover{
+    color:  hsl(190, 85%, 46%);
+    transform: scale(1.1);
+}
+
+.fa-brands.fa-instagram{
+    background: -webkit-linear-gradient(hsl(31, 86%, 57%), hsl(16, 77%, 57%), hsl(351, 72%, 51%), hwb(336 14% 20%), hsl(319, 77%, 42%)); 
+    -webkit-background-clip: text; 
+    -webkit-text-fill-color: transparent;
+}
+.fa-brands.fa-instagram:hover { 
+    background: -webkit-linear-gradient(hsl(31, 86%, 47%), hsl(16, 77%, 47%), hsl(351, 72%, 41%), hwb(336 14% 10%), hsl(319, 77%, 32%)); 
+    -webkit-background-clip: text; 
+    -webkit-text-fill-color: transparent;
+    transform: scale(1.1);
+}
+
+
+
+.payment-icons { 
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    padding: 1rem 0;
+} 
+
+.payment-icons li { 
+    margin: 0 10px; 
+    padding: auto;
+} 
+
+.payment-icons i { 
+    font-size: 1.5rem; /* Adjust size as needed */ 
+    transition: transform 0.3s ease; 
+} 
+.payment-icons i:hover {
+     transform: scale(1.1);
+
+}
+
+.fa-paypal {
+    color: #2154b4;
+}
+
+.fa-paypal:hover {
+    color: #0056b3; /* Slightly lighter blue for hover effect */
+    transform: scale(1.1);
+}
+
+.fa-cc-mastercard {
+    color: #EB001B; /* Red */
+}
+
+.fa-cc-mastercard:hover {
+    color: #F79E1B; /* Yellow */
+    transform: scale(1.1);
+}
+
+.fa-cc-visa {
+    color: #1A1F71; /* Visa Blue */
+}
+
+.fa-cc-visa:hover {
+    color: #2343c5; /* A lighter blue for hover effect */
+    transform: scale(1.1);
+}
+
+.fa-google-play {
+    background: linear-gradient(to right, #4285F4, #34A853, #FBBC04, #EA4335);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-size: 2rem; /* Adjust size as needed */
+    transition: transform 0.3s ease;
+}
+
+.fa-google-play:hover {
+    transform: scale(1.1);
+}
+
+
+.footer-bottom {
+    margin-top: 2rem;
+    margin-bottom: 0;
+    font-size: 0.9rem;
+    color: hsl(0, 26%, 89%);
+}

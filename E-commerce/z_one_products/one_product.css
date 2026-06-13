@@ -1,0 +1,534 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f0f0f0;
+    color: #333;
+}
+
+header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background-color: hsl(0, 0%, 20%);
+    color: hsl(0, 0%, 100%);
+    padding: 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    z-index: 1000;
+    gap: 5px;
+}
+
+#logo-container {
+    display: flex;
+    align-items: center;
+}
+
+#logo-container h3 {
+    cursor: pointer;
+}
+
+#logo {
+    height: 50px;
+    margin-right: 10px;
+    cursor: pointer;
+}
+
+#search-bar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+    background-color: hsl(0, 0%, 20%);
+    border-bottom: 1px solid hsl(0, 0%, 20%);
+    flex-grow: 1;
+    max-width: 600px;
+    margin: 0 20px;
+}
+
+#search-bar input[type="text"] {
+    padding: 10px;
+    margin: 10px;
+    width: 300px;
+    border: 1px solid hsl(0, 0%, 0%);
+    border-radius: 15px;
+}
+
+#search-bar button {
+    padding: 0;
+    font-size: 1rem;
+    color: hsl(0, 0%, 100%);
+    background-color: hsl(211, 100%, 50%);
+    border: none;
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#search-bar button:hover {
+    background-color: hsl(211, 86%, 64%);
+}
+
+.Navbar {
+    background-color: hsl(0, 0%, 20%);
+}
+
+#navigation {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    padding: 0;
+    margin-right: 20px;
+}
+
+#navigation li {
+    margin: 0 10px;
+}
+
+#navigation a {
+    text-decoration: none;
+    color: hsl(0, 0%, 100%);
+    padding: 5px 10px;
+    transition: color 0.3s ease, border 0.3s ease;
+}
+
+#navigations:hover {
+    color: hsl(0, 0%, 100%);
+    border: 1px solid hsla(240, 100%, 50%, 0.507);
+    padding: 2px 8px;
+    border-radius: 10px;
+    background-color: hsla(211, 100%, 50%, 0.349);
+    transition: color 0.3s ease, border 0.3s ease;
+}
+
+.active {
+    color: hsl(0, 0%, 100%);
+    border: 1px solid hsl(240, 100%, 50%);
+    padding: 2px 10px;
+    border-radius: 10px;
+    background-color: hsl(211, 100%, 50%);
+    text-decoration: underline;
+}
+
+#login a {
+    color: hsl(168, 76%, 42%);
+}
+
+#login a:hover {
+    color: hsl(162, 73%, 56%);
+    text-decoration: underline;
+}
+
+#product-details {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    max-width: 1200px;
+    margin: 100px auto 2rem;
+    padding: 2rem;
+    background-color: hsl(0, 0%, 100%);
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.single-product-image {
+    width: 45%;
+    margin-right: 5%;
+}
+
+.single-product-image #mainImg {
+    width: 100%;
+    height: auto;
+    border: 1px solid hsl(0, 0%, 87%);
+    border-radius: 10px;
+}
+
+.small-img {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 10px;
+    gap: 10px; 
+}
+
+.small-img-col {
+    flex-basis: 24%;
+    cursor: pointer;
+    border: 1px solid hsl(0, 0%, 87%); 
+    border-radius: 5px; 
+    padding: 5px; 
+    background-color: #ffffff;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); 
+}
+
+.small-img-col img {
+    width: 100%;
+    border-radius: 5px;
+}
+
+.single-product-details {
+    width: 50%;
+}
+
+.single-product-details h4 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+    color: #333;
+    padding-top: 40px;
+}
+
+.single-product-details h2 {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+    color: #28a745;
+}
+
+.single-product-details select{
+    display: block;
+    padding: 5px 10px ;
+    margin-bottom:10px ;
+}
+
+.single-product-details input[type="number"] {
+    width: 50px;
+    height: 40px;
+    padding-left: 10px;
+    font-size: 16px;
+    margin-right: 10px;
+    /* padding: 0.75rem;
+    margin-bottom: 1rem;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 1rem; */
+}
+.single-product-details input[type="number"]:focus{
+        outline: none;
+}
+
+.single-product-details button {
+    padding: 10px 20px;
+    font-size: 1rem;
+    color: hsl(0, 0%, 100%);
+    background-color: hsl(211, 100%, 50%);
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.single-product-details button:hover {
+    background-color: hsl(211, 100%, 35%);
+}
+
+.single-product-details span {
+        line-height: 25px;
+}
+.product-categories {
+    padding: 2rem;
+    width: 100%;
+    background-color: white;
+    margin: 20px 0;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+    text-align: center;
+}
+
+.product-categories h2 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+    background: linear-gradient(to right, hsl(294, 75%, 46%), #0ad8d8);  
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+.category-container {
+    display: flex; /* Use flexbox layout */
+    flex-wrap: nowrap; /* Prevent wrapping */
+    justify-content: space-around; /* Space between items */
+    overflow-x: auto; /* Enable horizontal scrolling if needed */
+}
+
+.category {
+    flex: 0 0 auto; /* Prevent shrinking or growing */
+    width: 200px; /* Set a fixed width */
+    margin: 0 1rem; /* Add some space between categories */
+    background-color: #f9f9f9;
+    border-radius: 10px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    text-align: center;
+    cursor: pointer;
+}
+
+.category img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-bottom: 1px solid #ddd;
+}
+.category:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgb(23, 82, 190);
+
+}
+
+.category h3 {
+    font-size: 1.2rem;
+    margin: 0.5rem 0;
+    color: #333;
+}
+.category h3:hover {
+    font-size: 1.1rem;
+    margin: 0.5rem 0;
+    color: #646161;
+}
+
+
+
+#newsletter-signup {
+    padding: 2rem;
+    width: 100%;
+}
+
+.newsletter-card {
+    background-color: rgba(0, 0, 0, 0.7);
+    padding: 2rem;
+    border-radius: 10px;
+    max-width: 600px;
+    margin: 0 auto;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+#newsletter-signup h2 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+    color: #ffdd57; /* Adjust color as needed */
+}
+
+#newsletter-signup p {
+    font-size: 1.1rem;
+    margin-bottom: 1rem;
+    color: #ccc;
+}
+
+#newsletter-signup form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#newsletter-signup input[type="email"] {
+    padding: 10px;
+    margin: 10px 0;
+    border: none;
+    border-radius: 5px;
+    width: 100%;
+    max-width: 400px;
+    font-size: 1rem;
+}
+
+#newsletter-signup button {
+    padding: 10px 20px;
+    color: white;
+    background-color: hsl(48, 100%, 50%);
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    font-size: 1rem;
+}
+
+#newsletter-signup button:hover {
+    background-color: hsl(48, 88%, 68%);
+}
+
+
+footer {
+    background-color: hsl(0, 0%, 20%);
+    color: hsl(0, 0%, 100%);
+    padding: 1rem 0; 
+    text-align: center;
+}
+
+.footer-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    margin: 0 auto;
+}
+
+.footer-section {
+    flex: 1 1 30%;
+    margin: 0.5rem; 
+}
+
+.footer-section h3 {
+    font-size: 1.2rem; 
+    margin-bottom: 0.5rem;
+}
+
+.footer-section p,
+.footer-section ul,
+.footer-section a {
+    color: hsl(0, 0%, 80%);
+    font-size: 0.9rem; 
+    text-decoration: none;
+}
+
+.footer-section ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-section ul li {
+    margin: 0.25rem 0; 
+}
+
+.footer-section ul li a:hover {
+    color: hsl(0, 0%, 100%);
+    text-decoration: underline;
+}
+
+.icon {
+    display: flex;
+    justify-content: center;
+    gap: 0.5rem; 
+    padding: 0.5rem 0;
+}
+
+.icon a {
+    color: hsl(0, 0%, 100%);
+    text-decoration: none;
+    transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.icon i {
+    font-size: 1.2rem; 
+}
+
+.footer-bottom {
+    margin-top: 1rem; 
+    margin-bottom: 0;
+    font-size: 0.8rem; 
+    color: hsl(0, 26%, 89%);
+}
+
+
+.fa-brands.fa-youtube.fa-5x {
+    color: rgb(255, 0, 0);
+}
+
+.fa-brands.fa-youtube.fa-5x:hover {
+    color: rgb(235, 11, 11);
+    transform: scale(1.1);
+}
+
+.fa-brands.fa-x-twitter {
+    color: rgb(133, 135, 136);
+}
+
+.fa-brands.fa-x-twitter:hover {
+    color: rgb(102, 102, 102);
+    transform: scale(1.1);
+}
+
+.fa-brands.fa-linkedin.fa-5x {
+    color: rgb(0, 195, 255);
+}
+
+.fa-brands.fa-linkedin.fa-5x:hover {
+    color: hsl(190, 85%, 46%);
+    transform: scale(1.1);
+}
+
+.fa-brands.fa-instagram {
+    background: -webkit-linear-gradient(hsl(31, 86%, 57%), hsl(16, 77%, 57%), hsl(351, 72%, 51%), hwb(336 14% 20%), hsl(319, 77%, 42%));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.fa-brands.fa-instagram:hover {
+    background: -webkit-linear-gradient(hsl(31, 86%, 47%), hsl(16, 77%, 47%), hsl(351, 72%, 41%), hwb(336 14% 10%), hsl(319, 77%, 32%));
+    -webkit-background-clip: text;
+
+    -webkit-text-fill-color: transparent;
+    transform: scale(1.1);
+}
+
+.payment-icons {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    padding: 1rem 0;
+}
+
+.payment-icons li {
+    margin: 0 10px;
+}
+
+.payment-icons i {
+    font-size: 1.5rem;
+    transition: transform 0.3s ease;
+}
+
+.payment-icons i:hover {
+    transform: scale(1.1);
+}
+
+.fa-paypal {
+    color: #2154b4;
+}
+
+.fa-paypal:hover {
+    color: #0056b3;
+    transform: scale(1.1);
+}
+
+.fa-cc-mastercard {
+    color: #EB001B; 
+}
+
+.fa-cc-mastercard:hover {
+    color: #F79E1B; 
+    transform: scale(1.1);
+}
+
+.fa-cc-visa {
+    color: #1A1F71; 
+}
+
+.fa-cc-visa:hover {
+    color: #2343c5;
+    transform: scale(1.1);
+}
+
+.fa-google-play {
+    background: linear-gradient(to right, #4285F4, #34A853, #FBBC04, #EA4335);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-size: 2rem; 
+    transition: transform 0.3s ease;
+}
+
+.fa-google-play:hover {
+    transform: scale(1.1);
+}
+
+
+.footer-bottom {
+    margin-top: 2rem;
+    margin-bottom: 0;
+    font-size: 0.9rem;
+    color: hsl(0, 26%, 89%);
+}

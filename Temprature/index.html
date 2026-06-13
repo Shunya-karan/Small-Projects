@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css"> </head>
+<body>
+    <form>
+        <h1>Temprature Conversion:</h1>
+        <input type="number" id="textbox" value=0>
+        <br><br>
+
+        <input type="radio" id="Tofehranite" name="unit">
+        <label for="Tofehranite">Celsius → Fahrenite</label>
+
+        <input type="radio" id="Tocelcius" name="unit">
+        <label for="Tocelcius">Fahrenite → Celsius </label>
+        <br><br>
+        <button type="button" onclick="convert()">Convert</button>
+        <h3 id="result"> Select a Unit</h3>
+    </form>
+
+    
+    <script src="index.js"></script>
+    
+</body>
+</html>

@@ -1,0 +1,53 @@
+body {
+    background-image: url(https://png.pngtree.com/thumb_back/fh260/background/20231231/pngtree-vibrant-watercolor-texture-abstract-blend-of-blue-and-yellow-image_13892081.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    margin: 0;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+#container {
+    background: rgba(255, 255, 255, 0.8);
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+
+
+input[type="number"] {
+    padding: 10px;
+    margin: 10px ;
+    font-size: rem;
+    border: 1px solid #ddd;
+    border-radius: 50px;
+    width: 100%;
+}
+
+button {
+    padding: 10px 20px;
+    font-size: 1rem;
+    color: #fff;
+    background-color: #007bff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+#attempt {
+    margin-top: 20px;
+    font-size: 0.6rem;
+    color: #ff0000;
+}

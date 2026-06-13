@@ -1,0 +1,76 @@
+body {
+    background-image: url(https://png.pngtree.com/thumb_back/fh260/background/20231231/pngtree-vibrant-watercolor-texture-abstract-blend-of-blue-and-yellow-image_13892081.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    margin: 0;
+}
+
+#Clock-Container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+#Clock {
+    font-family: monospace;
+    font-size: 5rem;
+    font-weight:bolder;
+    text-align: center;
+    color: rgb(0, 0, 0);
+    border: 2px solid #000000;
+    border-radius: 50%;
+    /* background: radial-gradient(circle at 50% 50%, #ff0000, #060881, #555); */
+    width: 400px;
+    height: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 4px 18px rgba(135, 55, 55, 10.3), 0 8px 16px rgba(0, 0, 0, 10.2), 0 12px 24px rgba(0, 0, 0, 10.1);
+    animation-name: colorChange;
+    animation-duration: 6s;
+    animation-iteration-count: infinite;
+    position: relative;
+}
+@media (max-width: 768px) {
+     #Clock { 
+        width: 300px;
+         height: 300px; 
+         font-size: 3rem; 
+        }
+         } 
+         /* Media query for larger screens */ 
+         @media (min-width: 769px) { 
+            #Clock {
+                 width: 400px; 
+                 height: 400px; 
+                 font-size: 4rem;
+            }
+        }
+@keyframes colorChange {
+    0% { background: radial-gradient(circle at 50% 50%, #fff, #aaa, #555); }
+    20% { background: radial-gradient(circle at 50% 50%, #f0f0f0, #bbb, #666); }
+    40% { background: radial-gradient(circle at 50% 50%, #e0e0e0, #ccc, #777); }
+    60% { background: radial-gradient(circle at 50% 50%, #d0d0d0, #ddd, #888); }
+    80% { background: radial-gradient(circle at 50% 50%, #c0c0c0, #eee, #999); }
+    100% { background: radial-gradient(circle at 50% 50%, #fff, #aaa, #555); }
+    from { transform: rotate(0deg); 
+    } 
+    25%{ 
+        transform: rotate(20deg);
+    }
+    50%{
+        transform: rotate(0deg)
+    }
+    75%{
+        transform: rotate(-20deg);
+    }
+    100%{
+        transform: rotate(0deg);
+    }
+
+
+}
+

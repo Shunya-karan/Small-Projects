@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>ShunyaCart</title>
+    <link rel="icon" type="img/png" href="/hompagimges/ShunyaCart_logo-removebg-preview.png">
+    <link rel="stylesheet" href="order.css">
+    <script src="https://kit.fontawesome.com/01fae3eaca.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <header>
+        <div id="logo-container">
+            <img src="hompagimges/ShunyaCart logo.png" id="logo" alt="ShunyaCart">
+            <h3>ShunyaCart</h3>
+        </div>
+        <nav class="Navbar">
+            <ul id="navigation">
+                <li><a id="navigations" href="index.html">Home</a></li>
+                <li><a id="navigations" href="about.html">About</a></li>
+                <li><a id="navigations" href="product.html">Shop</a></li>
+                <li><a id="navigations" href="order.html" class="active">Order</a></li>
+                <li><a id="navigations" href="contact.html">Contact</a></li>
+                <li id="login"><a href="login.html"><i class="fas fa-right-to-bracket"></i> Login</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+    <div class="order-container">
+        <h2>Order Summary</h2>
+        <div class="order-details">
+        </div>
+        <div class="total">
+            <p>Total: ₹<span id="total-price">0</span></p>
+        </div>
+        <h2>Shipping Information</h2>
+        <form id="order-form">
+            <div class="form-group">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" name="name" required>
+            </div>
+            <div class="form-group">
+                <label for="address">Address</label>
+                <input type="text" id="address" name="address" required>
+            </div>
+            <div class="form-group">
+                <label for="city">City</label>
+                <input type="text" id="city" name="city" required>
+            </div>
+            <div class="form-group">
+                <label for="state">State</label>
+                <input type="text" id="state" name="state" required>
+            </div>
+            <div class="form-group">
+                <label for="zip">ZIP Code</label>
+                <input type="text" id="zip" name="zip" required>
+            </div>
+            <div class="form-group">
+                <label for="country">Country</label>
+                <input type="text" id="country" name="country" required>
+            </div>
+            <button type="submit">Place Order</button>
+        </form>
+    </div>
+    <section id="newsletter-signup">
+        <div class="newsletter-card">
+            <h2>Subscribe to Our Newsletter</h2>
+            <p>Stay updated with the latest trends and offers. Enter your email below:</p>
+            <form action="#">
+                <input type="email" placeholder="Enter your email">
+                <button>Subscribe</button>
+            </form>
+        </div>
+    </section>
+    </main>
+    <footer>
+        <div class="footer-container">
+            <div class="footer-section">
+                <h3>About Us</h3>
+                <p>At ShunyaCart, we offer the best dresses for every occasion. Our mission is to make online shopping easy and enjoyable for everyone.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="order.html">Order</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="product.html">Product</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Payment Methods</h3>
+                <ul class="payment-icons">
+                    <li><i class="fa-brands fa-paypal"></i></li>
+                    <li><i class="fa-brands fa-cc-mastercard"></i></li>
+                    <li><i class="fa-brands fa-cc-visa"></i></li>
+                    <li><i class="fa-brands fa-google-play"></i></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Stay Connected</h3>
+                <div class="icon">
+                    <a target="_blank" href="https://www.youtube.com/">
+                        <i class="fa-brands fa-youtube fa-5x"></i>
+                    </a>
+                    <a target="_blank" href="https://www.x.com/">
+                        <i class="fa-brands fa-x-twitter"></i>
+                    </a>
+                    <a target="_blank" href="https://www.linkedin.com/">
+                        <i class="fa-brands fa-linkedin fa-5x"></i>
+                    </a>
+                    <a target="_blank" href="https://www.instagram.com/">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 ShunyaCart. All rights reserved.</p>
+        </div>
+    </footer>
+    <script src="order.js"></script>
+</body>
+</html>

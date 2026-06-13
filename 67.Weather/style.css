@@ -1,0 +1,145 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: hsl(0, 0%, 95%);
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center; /* Center content vertically */
+    height: 100vh;
+}
+
+.WeatherForm {
+    margin: 30px;
+}
+
+.cityInput {
+    padding: 10px;
+    font-size: 2rem;
+    font-weight: bold;
+    border: 2px solid hsla(0, 0%, 20%, 0.3);
+    border-radius: 10px;
+    margin: 10px;
+    width: 300px;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.cityInput:focus {
+    border-color: hsla(122, 39%, 50%);
+    box-shadow: 0 0 10px hsla(122, 39%, 50%, 0.5);
+}
+
+button[type="submit"] {
+    padding: 20px 30px;
+    font-weight: bold;
+    font-size: 2rem;
+    background-color: hsla(122, 39%, 50%);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: transform 0.3s, background-color 0.3s;
+}
+
+button[type="submit"]:hover {
+    background-color: hsla(122, 39%, 40%);
+    transform: scale(0.9);
+}
+
+.card {
+    background: linear-gradient(180deg, hsl(210, 100%, 75%), hsl(40, 100%, 70%));
+    padding: 50px;
+    box-shadow: 2px 2px 5px hsla(0, 0%, 0%, 0.582);
+    border-radius: 15px;
+    min-width: 300px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: scale(1.05);
+    box-shadow: 4px 4px 10px hsla(0, 0%, 0%, 0.582);
+}
+
+h1 {
+    font-size: 3.5rem;
+    margin-top: 0;
+    margin-bottom: 25px;
+}
+
+p {
+    font-size: 1.5rem;
+    margin: 5px 0;
+}
+
+.cityDisplay,
+.temperature {
+    font-size: 3.5rem;
+    font-weight: bold;
+    color: hsl(0, 0%, 0%, 0.75);
+    margin-bottom: 25px;
+}
+
+.humidity {
+    font-weight: bold;
+    margin-bottom: 25px;
+}
+
+.descriptionDisplay {
+    font-style: italic;
+    font-weight: bold;
+    font-size: 2rem;
+}
+
+.weatheremoji {
+    margin: 0;
+    font-size: 7.5rem;
+    animation: bounce 1s infinite;
+}
+
+.errordisplay {
+    color: red;
+    font-weight: bold;
+    margin-top: 1rem;
+    transition: opacity 0.5s ease;
+}
+
+/* Adding animation */
+@keyframes bounce {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+    .cityInput {
+        width: 80%;
+    }
+
+    button[type="submit"] {
+        width: 80%;
+    }
+
+    .card {
+        padding: 30px;
+        min-width: 90%;
+    }
+
+    h1 {
+        font-size: 2.5rem;
+    }
+
+    p {
+        font-size: 1.2rem;
+    }
+
+    .weatheremoji {
+        font-size: 5rem;
+    }
+}

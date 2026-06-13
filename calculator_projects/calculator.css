@@ -1,0 +1,98 @@
+body {
+    margin: 0;
+    display: flex;
+    flex-direction: column; /* Ensure elements stack vertically */
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: linear-gradient(5deg, rgb(93, 0, 0), rgb(9, 2, 75));
+}
+
+h1 {
+    text-align: center;
+    text-decoration: dashed;
+    font-size: 40px;
+    text-shadow: 3px 4px 5px red, -3px -4px 5px white;
+    color: white; /* Ensures visibility against dark background */
+    margin-bottom: 20px; /* Space between the heading and calculator */
+}
+
+#display {
+    width: 100%;
+    height: 90px; /* Standard height for desktop */
+    font-size: 50px; /* Standard font size for desktop */
+    text-align: left;
+    background-color: hsl(0, 0%, 0%);
+    color: white;
+    border-radius: 5px;
+    border: none;
+    padding: 10px; /* Add padding for better spacing */
+    box-shadow: inset 0 0 10px rgba(255, 255, 255, 0.2); 
+}
+
+.container {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: hsl(0, 0%, 0%);
+    border-radius: 10px;
+    max-width: 500px; /* Desktop width */
+    width: 100%; /* Flexible for larger screens */
+    overflow: hidden;
+}
+
+.keys {
+    display:grid;
+    grid-template-columns: repeat(4, 1fr); /* 4-column layout */
+    gap: 10px;
+    padding: 20px;
+    background: transparent;
+    box-shadow: 0px 3px 15px rgba(255, 255, 255, 0.5);
+}
+
+input {
+    width: 100px;
+    height: 80px;
+    border-radius: 100vh;
+    border: none;
+    background: transparent;
+    color: rgb(255, 255, 255);
+    font-size: 25px;
+    font-weight: bolder;
+    cursor: pointer;
+    box-shadow: -6px -2px 13px rgba(255, 255, 255, 0.3), 6px 2px 13px rgba(31, 5, 125, 0.3);
+}
+
+input:hover {
+    background-color: hsl(0, 1%, 34%);
+}
+
+input:active {
+    background-color: hsl(0, 0%, 67%);
+}
+
+.operator {
+    color: rgb(255, 255, 255);
+    background-color: hsl(39, 100%, 50%);
+}
+
+.operator:hover {
+    background-color: hsl(39, 100%, 60%);
+}
+
+.operator:active {
+    background-color: hsl(39, 100%, 80%);
+}
+
+.operator-eq {
+    background-color: blue;
+}
+
+.operator-eq:hover {
+    background-color: hsl(240, 100%, 70%);
+}
+
+.operator-eq:active {
+    background-color: hsl(240, 100%, 80%);
+}
+
+
+
